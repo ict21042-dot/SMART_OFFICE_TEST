@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Logs and runtime files
+*.log
+recognition.log
+*.pid
+*.seed
+
+# IDE / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints
+
+# Models and large binary files (do not commit model weights)
+*.tflite
+/models/
+/mobilefacenet.tflite
+
+# Database / runtime files
+*.sqlite3
+
+# Test outputs & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Pyre / MyPy, other caches
+.mypy_cache/
+.pyre/
+.mediapipe/*
+
+# Face data (sensitive)
+known_faces.json
+
+# Misc
+node_modules/
+coverage.xml
+
+# Backup files
+*~
+*.bak
+
+# Allow checking in certain files if needed by removing entries above
+face_detection copy.py
+face_detection_db.py
+face_detection.py
+face_detection1.py
+face_detection1(1).py
